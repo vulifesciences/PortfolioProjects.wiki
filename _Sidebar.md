@@ -5,4 +5,4 @@
 
 [**Discover major project ideas**](https://github.com/vulifesciences/PortfolioProjects/wiki/Discover-Major-Project-Ideas)
 
-[**Discover minor project ideas**]()
+[**Discover minor project ideas**](https://github.com/vulifesciences/PortfolioProjects/wiki/Discover-Minor-Project-Ideas)
