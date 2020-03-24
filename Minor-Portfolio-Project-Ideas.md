@@ -1,1 +1,0 @@
-Click through to discover more about minor project suggestions:
